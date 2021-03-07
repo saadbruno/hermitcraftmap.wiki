@@ -14,4 +14,6 @@ This will create a fork of the repository, in which you should be able to add mo
 
 3 - Edit the JSON file to add the new place. If you don't know how JSON works, just copy any of the previous listed places to the end of the JSON file, and you should be good.
 
-4 - Once you're done, scroll all the way down and click the green "Propose Changes" button
+4 - (optional, but recommended) Once you're done, copy all the contents of the JSON and run it through a [JSON validator](https://jsonformatter.curiousconcept.com/)
+
+5 - If everything looks good, go back to GitHub, scroll all the way down and click the green "Propose Changes" button
